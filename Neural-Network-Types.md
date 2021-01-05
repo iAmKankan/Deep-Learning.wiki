@@ -10,10 +10,10 @@
 
 # Feed Forward Neural Networks
 * Applications on Feed Forward Neural Networks:
-   * Simple classification (where traditional Machine-learning based classification algorithms have limitations)
-   * Face recognition [Simple straight forward image processing]
-   * Computer vision [Where target classes are difficult to classify]
-   * Speech Recognition
+  1. Simple classification (where traditional Machine-learning based classification algorithms have limitations)
+1.   Face recognition [Simple straight forward image processing]
+1.   Computer vision [Where target classes are difficult to classify]
+1.   Speech Recognition
 * Advantages of Feed Forward Neural Networks
 1. Less complex, easy to design & maintain
 1. Fast and speedy [One-way propagation]

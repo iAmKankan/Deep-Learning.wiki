@@ -1,7 +1,7 @@
 #  Perceptron
+![perceptron](https://d1m75rqqgidzqn.cloudfront.net/wp-data/2020/05/26143602/Blog-images_21_5_2020-01-300x200.jpg)
 * one of the simplest and oldest models of Neuron. 
 * It is the smallest unit of neural network that does certain computations to detect features or business intelligence in the input data.
-![perceptron](https://d1m75rqqgidzqn.cloudfront.net/wp-data/2020/05/26143602/Blog-images_21_5_2020-01-300x200.jpg)
 * Advantages of Perceptron
    * Perceptrons can implement Logic Gates like AND, OR, or NAND
 

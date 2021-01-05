@@ -10,7 +10,7 @@
 
 # Feed Forward Neural Networks
 * Applications on Feed Forward Neural Networks:
-  1. Simple classification (where traditional Machine-learning based classification algorithms have limitations)
+1. Simple classification (where traditional Machine-learning based classification algorithms have limitations)
 1.   Face recognition [Simple straight forward image processing]
 1.   Computer vision [Where target classes are difficult to classify]
 1.   Speech Recognition
@@ -18,5 +18,6 @@
 1. Less complex, easy to design & maintain
 1. Fast and speedy [One-way propagation]
 1. Highly responsive to noisy data
-Disadvantages of Feed Forward Neural Networks:
-Cannot be used for deep learning [due to absence of dense layers and back propagation]
+
+* Disadvantages of Feed Forward Neural Networks:
+ * Cannot be used for deep learning [due to absence of dense layers and back propagation]

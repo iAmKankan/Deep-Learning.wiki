@@ -20,4 +20,4 @@
 1. Highly responsive to noisy data
 
 * Disadvantages of Feed Forward Neural Networks:
- * Cannot be used for deep learning [due to absence of dense layers and back propagation]
+    * Cannot be used for deep learning [due to absence of dense layers and back propagation]

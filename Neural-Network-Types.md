@@ -9,6 +9,7 @@
    * Perceptrons can only learn linearly separable problems such as boolean AND problem. For non-linear problems such as boolean XOR problem, it does not work.
 
 # Feed Forward Neural Networks
+![feed](https://d1m75rqqgidzqn.cloudfront.net/2019/11/feed-foward-nn-infograph1-300x226.jpg)
 * Applications on Feed Forward Neural Networks:
 1. Simple classification (where traditional Machine-learning based classification algorithms have limitations)
 1.   Face recognition [Simple straight forward image processing]

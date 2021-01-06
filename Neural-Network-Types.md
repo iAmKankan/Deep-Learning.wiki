@@ -59,3 +59,10 @@ Propagation is uni-directional where CNN contains one or more convolutional laye
 ### Disadvantages of Convolution Neural Network:
 * Comparatively complex to design and maintain
 * Comparatively slow [depends on the number of hidden layers]
+
+
+# Recurrent Neural Networks
+![Recurrent Neural Networks](https://d1m75rqqgidzqn.cloudfront.net/wp-data/2020/05/26145050/Blog-images_21_5_2020-03-630x420.jpg)
+
+
+

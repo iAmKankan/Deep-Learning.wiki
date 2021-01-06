@@ -42,7 +42,7 @@ Inputs are multiplied with weights and fed to the activation function and in bac
 * Comparatively slow (depends on number of hidden layers)
 
 # Convolutional Neural Network
-
+![convo](https://d1m75rqqgidzqn.cloudfront.net/wp-data/2019/11/07200605/convolutional-nn.jpg)
 ### Applications on Convolution Neural Network
 * Image processing
 * Computer Vision

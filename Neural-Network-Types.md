@@ -41,4 +41,21 @@ Inputs are multiplied with weights and fed to the activation function and in bac
 * Comparatively complex to design and maintain
 * Comparatively slow (depends on number of hidden layers)
 
+# Convolutional Neural Network
 
+### Applications on Convolution Neural Network
+* Image processing
+* Computer Vision
+* Speech Recognition
+* Machine translation
+Convolution neural network contains a three-dimensional arrangement of neurons, instead of the standard two-dimensional array. The first layer is called a convolutional layer. Each neuron in the convolutional layer only processes the information from a small part of the visual field. Input features are taken in batch-wise like a filter. The network understands the images in parts and can compute these operations multiple times to complete the full image processing. Processing involves conversion of the image from RGB or HSI scale to grey-scale. Furthering the changes in the pixel value will help to detect the edges and images can be classified into different categories.
+
+
+Propagation is uni-directional where CNN contains one or more convolutional layers followed by pooling and bidirectional where the output of convolution layer goes to a fully connected neural network for classifying the images as shown in the above diagram. Filters are used to extract certain parts of the image. In MLP the inputs are multiplied with weights and fed to the activation function. Convolution uses RELU and MLP uses nonlinear activation function followed by softmax. Convolution neural networks show very effective results in image and video recognition, semantic parsing and paraphrase detection.
+
+### Advantages of Convolution Neural Network:
+* Used for deep learning with few parameters
+* Less parameters to learn as compared to fully connected layer
+### Disadvantages of Convolution Neural Network:
+* Comparatively complex to design and maintain
+* Comparatively slow [depends on the number of hidden layers]
